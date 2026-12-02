@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Sarthak Kotawar, Full-Stack Developer">
+  <style>
+    text { font-family: 'Google Sans', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .float { animation: float 6s ease-in-out infinite; }
+    .d2 { animation-delay: -1.5s; }
+    .d3 { animation-delay: -3s; }
+    .d4 { animation-delay: -4.5s; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+    .role { opacity: 0; animation: cycle 9s linear infinite; }
+    .r2 { animation-delay: 3s; }
+    .r3 { animation-delay: 6s; }
+    @keyframes cycle { 0% { opacity: 0; } 4%,29% { opacity: 1; } 33%,100% { opacity: 0; } }
+    .dot { animation: hop 1.6s ease-in-out infinite; }
+    @keyframes hop { 0%,60%,100% { transform: translateY(0); } 30% { transform: translateY(-9px); } }
+  </style>
+
+  <rect width="1200" height="320" rx="24" fill="#202124"/>
+
+  <g opacity="0.85">
+    <circle class="float" cx="110" cy="80" r="34" fill="#8AB4F8" opacity="0.35"/>
+    <rect class="float d2" x="150" y="215" width="46" height="46" rx="12" fill="#F28B82" opacity="0.4"/>
+    <circle class="float d3" cx="1085" cy="235" r="40" fill="#81C995" opacity="0.35"/>
+    <rect class="float d4" x="1010" y="55" width="50" height="50" rx="14" fill="#FDD663" opacity="0.4"/>
+    <circle class="float d3" cx="230" cy="130" r="8" fill="#FDD663"/>
+    <circle class="float d2" cx="965" cy="170" r="8" fill="#8AB4F8"/>
+  </g>
+
+  <text x="600" y="125" text-anchor="middle" font-size="58" font-weight="700" fill="#E8EAED">Sarthak Kotawar</text>
+
+  <g text-anchor="middle" font-size="26">
+    <text class="role" x="600" y="178" fill="#8AB4F8">Full-Stack MERN Developer</text>
+    <text class="role r2" x="600" y="178" fill="#81C995">Java &amp; DSA Enthusiast</text>
+    <text class="role r3" x="600" y="178" fill="#FDD663">Cloud &amp; AI Explorer</text>
+  </g>
+
+  <text x="600" y="222" text-anchor="middle" font-size="18" fill="#9AA0A6">Final Year CSE  •  Walchand Institute of Technology, Solapur</text>
+
+  <circle class="dot" cx="558" cy="262" r="7" fill="#8AB4F8"/>
+  <circle class="dot" style="animation-delay:.15s" cx="586" cy="262" r="7" fill="#F28B82"/>
+  <circle class="dot" style="animation-delay:.3s" cx="614" cy="262" r="7" fill="#FDD663"/>
+  <circle class="dot" style="animation-delay:.45s" cx="642" cy="262" r="7" fill="#81C995"/>
+</svg>

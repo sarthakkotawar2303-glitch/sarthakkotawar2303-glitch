@@ -10,18 +10,16 @@
 
 - 🎓 Final-year Computer Science & Engineering student at **Walchand Institute of Technology, Solapur** (CGPA **9.59/10**)
 - 💻 Full-stack developer focused on the **MERN stack**
-- ☕ Strong foundation in Java, OOP and Data Structures & Algorithms, with **280+ LeetCode problems** solved
+- ☕ Strong foundation in Java, OOP and Data Structures & Algorithms, with **440+ LeetCode problems** solved
 - ☁️ Exploring cloud computing, cloud security and AI-powered applications
 
 ## 🔴 Tech Stack
 
-| Area | Tools |
-|---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=java,js" alt="Java, JavaScript" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,bootstrap,tailwind" alt="React, HTML, CSS, Bootstrap, Tailwind CSS" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi" alt="Node.js, Express, Spring, FastAPI" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" alt="MongoDB, MySQL, PostgreSQL" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" alt="Git, GitHub, Postman, VS Code" /> |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,js,react,html,css,bootstrap,tailwind,nodejs,express,spring,fastapi,mongodb,mysql,postgres,git,github,postman,vscode&perline=9" alt="Java, JavaScript, React, HTML, CSS, Bootstrap, Tailwind CSS, Node.js, Express, Spring, FastAPI, MongoDB, MySQL, PostgreSQL, Git, GitHub, Postman, VS Code" />
+
+</div>
 
 ## 🟡 Featured Projects
 
@@ -55,8 +53,6 @@ Java practice repository covering problem solving, algorithms and core programmi
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sarthakkotawar2303-glitch&show_icons=true&hide_border=true&bg_color=202124&title_color=8AB4F8&text_color=E8EAED&icon_color=81C995" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthakkotawar2303-glitch&layout=compact&hide_border=true&bg_color=202124&title_color=8AB4F8&text_color=E8EAED&icon_color=81C995" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=sarthakkotawar2303-glitch&hide_border=true&background=202124&ring=8AB4F8&fire=F28B82&currStreakLabel=FDD663&sideLabels=81C995&currStreakNum=E8EAED&sideNums=E8EAED&dates=9AA0A6" alt="GitHub streak" />
 

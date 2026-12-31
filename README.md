@@ -7,10 +7,6 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;Java+%26+Spring+Boot+Developer;MERN+Stack+Developer;Backend+%26+API+Development;Building+Solutions+That+Matter" alt="Animated developer introduction" />
-
-<br/><br/>
-
 <a href="https://github.com/sarthakkotawar2303-glitch">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
@@ -23,11 +19,7 @@
 <a href="mailto:sarthakkotawar@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=sarthakkotawar2303-glitch&style=flat-square&color=58A6FF&label=PROFILE+VIEWS" />
-
+<br/>
 </div>
 
 ---

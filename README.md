@@ -34,7 +34,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=58A6FF&width=430&lines=Hello%2C+I'm+Sarthak+Kotawar;Full+Stack+Developer;Java+%26+Backend+Enthusiast;Always+Learning+Something+New" alt="About me animation" />
 
-<br/><br/>
+
 
 I am a Computer Science and Engineering student at **Walchand Institute of Technology, Solapur**, passionate about full-stack development and building practical software solutions.
 
